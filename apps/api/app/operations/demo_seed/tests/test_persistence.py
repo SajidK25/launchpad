@@ -175,7 +175,7 @@ def test_fresh_database_migrates_to_head_with_usable_ledger_tables() -> None:
                         )
                     ).all()
                 )
-                assert revision == "0017_demo_seed_ownership"
+                assert revision == "0018_comments_replies"
                 assert {"demo_seed_datasets", "demo_seed_artifacts"} <= tables
         finally:
             await engine.dispose()
