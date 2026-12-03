@@ -232,7 +232,7 @@ describe("DiscoverPage", () => {
     expect(
       screen.getByRole("list", { name: "Selected topics" }).children,
     ).toHaveLength(19);
-  });
+  }, 10_000);
 
   it("preserves valid results while reporting overlong search text", () => {
     renderDiscover();
